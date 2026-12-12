@@ -1,0 +1,99 @@
+{
+  "metadata": {
+    "resource_type": {
+      "id": "publication-preprint"
+    },
+    "title": "The Erdős–Nešetřil conjecture for large Ore-degree",
+    "publication_date": "2026-12-13",
+    "version": "1.0.0",
+    "creators": [
+      {
+        "person_or_org": {
+          "type": "personal",
+          "given_name": "Qian",
+          "family_name": "Peng",
+          "identifiers": [
+            {
+              "scheme": "orcid",
+              "identifier": "0009-0009-2486-2485"
+            }
+          ]
+        },
+        "affiliations": []
+      },
+      {
+        "person_or_org": {
+          "type": "personal",
+          "given_name": "Peiwei",
+          "family_name": "Wu",
+          "identifiers": [
+            {
+              "scheme": "orcid",
+              "identifier": "0009-0008-3096-1669"
+            }
+          ]
+        },
+        "affiliations": []
+      }
+    ],
+    "contributors": [
+      {
+        "person_or_org": {
+          "type": "personal",
+          "given_name": "Qian",
+          "family_name": "Peng",
+          "identifiers": [
+            {
+              "scheme": "orcid",
+              "identifier": "0009-0009-2486-2485"
+            }
+          ]
+        },
+        "role": {
+          "id": "contactperson"
+        },
+        "affiliations": []
+      }
+    ],
+    "publisher": "Zenodo",
+    "description": "<p>For every integer D = 4a + r ≥ 2 · 10<sup>1000</sup> with 0 ≤ r ≤ 3, the maximum strong chromatic index of a finite simple graph with adjacent degree sums at most D is 5a² + 2ar + ⌊r²/4⌋. The same maximum holds for the clique number of the square of the line graph. Five-cycle blow-ups attain both bounds in every residue class. This proves the Ore-degree conjecture of Chen, Huang, Yu, and Zhou for all sufficiently large Ore-degrees, uniformly in graph order. At D = 2Δ it recovers the sharp maximum-degree bound Δ² + ⌊Δ/2⌋².</p><p>Write n = D/2 and let d<sub>e</sub> be the conflict degree of an edge e. For every positive D, each strong clique Q satisfies ∑<sub>e∈Q</sub> (5n²/2 − d<sub>e</sub> − 1)<sup>−1</sup> ≤ 1. Equality characterizes the entire edge set of a balanced five-cycle blow-up component. An integer certificate on at most six positions controls mixed red and blue incidences, red triangles and endpoint degree imbalance. In the large-degree range, every strong clique within n/1000 of the integer optimum lies on complete consecutive links of total order 5a + r.</p><p>Near equality in the reciprocal bound yields five large sets with complete consecutive links. Enlarging and removing these sets leaves a graph that admits recoloring along bounded paths by the Lovász local lemma. In reverse order, induced pairs around missing links and a matching of edges to colors extend every exterior coloring. Degree sums on individual links and a count at shared exterior neighbors recover the exact integer bound even in the tight odd case.</p>",
+    "rights": [
+      {
+        "id": "cc-by-4.0"
+      }
+    ],
+    "languages": [
+      {
+        "id": "eng"
+      }
+    ],
+    "subjects": [
+      {"subject": "strong edge coloring"},
+      {"subject": "strong chromatic index"},
+      {"subject": "Ore-degree"},
+      {"subject": "strong clique"},
+      {"subject": "induced matching"},
+      {"subject": "five-cycle"},
+      {"subject": "probabilistic method"},
+      {"subject": "MSC 2020: 05C15"},
+      {"subject": "MSC 2020: 05C70"},
+      {"subject": "MSC 2020: 05D40"}
+    ],
+    "related_identifiers": [
+      {
+        "scheme": "url",
+        "identifier": "https://github.com/zxcipo753/exact-ore-degree-erdos-nesetril-strong-edge-coloring/releases/tag/v1.0.0",
+        "relation_type": {
+          "id": "issupplementedby"
+        },
+        "resource_type": {
+          "id": "software"
+        }
+      }
+    ]
+  },
+  "files": {
+    "enabled": true,
+    "default_preview": "main.pdf"
+  }
+}

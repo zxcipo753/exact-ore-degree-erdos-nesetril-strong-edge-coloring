@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying preprint when using the results or the certificate."
+title: "The Erdős–Nešetřil conjecture for large Ore-degree"
+authors:
+  - given-names: Qian
+    family-names: Peng
+    email: qianpeng@student.unimelb.edu.au
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+  - given-names: Peiwei
+    family-names: Wu
+    orcid: "https://orcid.org/0009-0008-3096-1669"
+contact:
+  - given-names: Qian
+    family-names: Peng
+    email: qianpeng@student.unimelb.edu.au
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+version: "1.0.0"
+date-released: "2026-12-13"
+license: CC-BY-4.0
+repository-code: "https://github.com/zxcipo753/exact-ore-degree-erdos-nesetril-strong-edge-coloring"
+url: "https://github.com/zxcipo753/exact-ore-degree-erdos-nesetril-strong-edge-coloring/releases/tag/v1.0.0"
+keywords:
+  - "strong edge coloring"
+  - "strong chromatic index"
+  - "Ore-degree"
+  - "strong clique"
+  - "induced matching"
+  - "five-cycle"
+  - "probabilistic method"
+  - "MSC 2020: 05C15"
+  - "MSC 2020: 05C70"
+  - "MSC 2020: 05D40"
+preferred-citation:
+  type: unpublished
+  title: "The Erdős–Nešetřil conjecture for large Ore-degree"
+  authors:
+    - given-names: Qian
+      family-names: Peng
+      email: qianpeng@student.unimelb.edu.au
+      orcid: "https://orcid.org/0009-0009-2486-2485"
+    - given-names: Peiwei
+      family-names: Wu
+      orcid: "https://orcid.org/0009-0008-3096-1669"
+  year: 2026
+  month: 12
+  date-released: "2026-12-13"
+  version: "1.0.0"
+  url: "https://github.com/zxcipo753/exact-ore-degree-erdos-nesetril-strong-edge-coloring/releases/tag/v1.0.0"
+  notes: "Preprint."
