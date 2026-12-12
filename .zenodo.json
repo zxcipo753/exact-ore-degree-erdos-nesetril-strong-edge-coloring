@@ -5,7 +5,7 @@
     },
     "title": "The Erdős–Nešetřil conjecture for large Ore-degree",
     "publication_date": "2026-12-13",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "creators": [
       {
         "person_or_org": {
@@ -82,7 +82,7 @@
     "related_identifiers": [
       {
         "scheme": "url",
-        "identifier": "https://github.com/zxcipo753/exact-ore-degree-erdos-nesetril-strong-edge-coloring/releases/tag/v1.0.0",
+        "identifier": "https://github.com/zxcipo753/exact-ore-degree-erdos-nesetril-strong-edge-coloring/releases/tag/v1.1.0",
         "relation_type": {
           "id": "issupplementedby"
         },

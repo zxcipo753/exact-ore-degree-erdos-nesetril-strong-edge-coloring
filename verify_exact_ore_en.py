@@ -500,6 +500,7 @@ def check_ranges(rows):
 
 
 def certificates():
+    blocks = load_certificate()
     check_ranges(PARAMETERS)
     table, labels = catalog()
     trans = orbit_vertices(labels)
@@ -507,7 +508,6 @@ def certificates():
     defects = {label(table, 3, g, r) for g, r in [(3, 1), (7, 1), (7, 3), (7, 7)]}
     need(len(defects) == 4 and None not in defects and not face & defects, 'defect support')
     samples = moments(table)
-    blocks = load_certificate()
     params = tuple(check_block(table, labels, trans, face, samples, data) for data in blocks)
     need(params == ((),)+PARAMETERS, 'certificate parameters')
     explicit_maps(table, labels, samples)
@@ -1552,9 +1552,9 @@ def split_blocks(raw):
 
 def load_certificate():
     path = Path(__file__).resolve().parent.joinpath("certificate_ore.txt")
-    raw = path.read_text(encoding="utf-8")
-    need(sha256(raw.encode("utf-8")).hexdigest() == CERT_DIGEST, "certificate digest")
-    return split_blocks(raw)
+    data = path.read_bytes()
+    need(sha256(data).hexdigest() == CERT_DIGEST, "certificate digest")
+    return split_blocks(data.decode("utf-8"))
 
 
 if __name__ == "__main__":

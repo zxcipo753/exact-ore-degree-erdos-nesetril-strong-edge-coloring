@@ -164,7 +164,7 @@ The maximum-degree theorem in the companion paper~\cite{PW} concerns
 a strictly smaller class even when $D$ is even. A star can have
 degree $D-1$ at its center. More importantly, high degrees persist
 at the extremal scale. For $D=4a+3$ the last row of Table~\ref{tab:res}
-itself has a vertex of degree $2a+2>n$. For $D=4a+2$, the cyclic sizes
+itself has a vertex of degree $2a+2>n$. For $D=4a+2$ with $a\ge1$, the cyclic sizes
 $(a,a,a+1,a,a+1)$ give an admissible graph with $K-1$ edges and
 maximum degree $2a+2>n$. Thus imposing an individual cap at $n$
 would exclude graphs even one edge short of the optimum.
@@ -1793,8 +1793,9 @@ a repeated color. This gives seven colors, as required.
 \section{Computational verification}\label{sec:verification}
 
 The finite comparison in Section~\ref{sec:certificate} is the
-computer-assisted step. The verifier first checks the digest of the
-integer certificate. It builds the orbit table, expands the polynomials
+computer-assisted step. As its first operation, the verifier checks the
+raw-byte SHA-256 digest of the integer certificate. It then builds the
+orbit table, expands the polynomials
 and records in all five blocks, and checks nonnegativity, the exact
 zero sets and the five minima. It also checks rational comparisons in the
 extraction, extension and recoloring arguments. The interpretation
@@ -1809,9 +1810,12 @@ as errors and bytecode writing disabled. The accompanying repository
 gives the exact commands for ordinary and optimized execution.
 The only imports are from \texttt{collections}, \texttt{fractions},
 \texttt{hashlib}, \texttt{itertools} and \texttt{pathlib}.
-The abstract syntax tree counts are $0/0/0/0$ for assertions,
-floating-point or complex literals, true division and forbidden
-imports or names, respectively. The arithmetic uses integers and
+The abstract syntax tree counts are $0/0/0/0$ for \texttt{assert}
+statements, floating-point or complex literals, true-division operators,
+and disallowed imports or identifiers (defined as any import outside the
+five standard-library modules above or any reference to \texttt{eval},
+\texttt{exec}, \texttt{compile}, \texttt{\_\_import\_\_}, \texttt{float},
+or \texttt{complex}), respectively. The arithmetic uses integers and
 exact fractions. The two modes produce byte-identical standard
 output, 89 lines ending in \texttt{PASS} and a newline.
 The file sizes and SHA-256 digests are as follows.
@@ -1820,8 +1824,8 @@ The file sizes and SHA-256 digests are as follows.
 \toprule
 Object and SHA-256 digest & Bytes\\
 \midrule
-\verifier & 60,124\\
-\multicolumn{2}{@{}l@{}}{\small\texttt{c4a8baba2f783b1271330a6fe5bc8510b7c8e563de42f4bbdc086fcc06a77cd8}}\\[3pt]
+\verifier & 60,112\\
+\multicolumn{2}{@{}l@{}}{\small\texttt{3693c9c3401586e367bd574100e2c12358708927dfc09e904ec23899502b4980}}\\[3pt]
 \cert & 4,514,688\\
 \multicolumn{2}{@{}l@{}}{\small\texttt{b8a8f69170635b9d7402dea4b36599a4ffd57e9b215af653d56b3fdf607b8931}}\\[3pt]
 Standard output & 4,612\\
@@ -1831,19 +1835,19 @@ Standard output & 4,612\\
 \end{center}
 
 \paragraph{Resource use.}
-The reference measurements were approximately $6.1$--$6.3$ seconds
-and $117$--$120$ MiB peak resident memory, below $150$ MiB.
-The following single-threaded repeat runs used the two Python
-installations identified in the repository. Times are elapsed seconds.
+The reference measurements were approximately $6.1$--$6.2$ seconds
+and $116$--$119$ MiB peak resident memory, below $150$ MiB.
+The following single-threaded repeat runs used two Python~3
+interpreters. Times are elapsed seconds.
 \begin{center}
 \begin{tabular}{@{}llrrr@{}}
 \toprule
-Installation & Mode & Seconds & Peak resident bytes & Output bytes\\
+Interpreter & Mode & Seconds & Peak resident bytes & Output bytes\\
 \midrule
-Default & Normal    & 9.47 & 113,754,112 & 4,612\\
-Default & Optimized & 9.39 & 114,917,376 & 4,612\\
-Miniconda & Normal    & 6.12 & 115,179,520 & 4,612\\
-Miniconda & Optimized & 6.06 & 119,160,832 & 4,612\\
+Python 3.9.6  & Normal    & 9.59 & 103,186,432 & 4,612\\
+Python 3.9.6  & Optimized & 9.60 & 103,366,656 & 4,612\\
+Python 3.13.5 & Normal    & 6.07 & 124,780,544 & 4,612\\
+Python 3.13.5 & Optimized & 6.15 & 121,454,592 & 4,612\\
 \bottomrule
 \end{tabular}
 \end{center}

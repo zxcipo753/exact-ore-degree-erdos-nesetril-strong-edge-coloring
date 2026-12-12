@@ -26,7 +26,7 @@ For $D=2\Delta$ this recovers the sharp maximum-degree bound $\Delta^2+\lfloor\D
 
 ## Reproduction
 
-Keep [the certificate](certificate_ore.txt) beside [the verifier](verify_exact_ore_en.py). Run either command from this directory using Python 3 and its standard library. The repeat timings in Section 9 used Python 3.8.10 (default) and Python 3.13.5 (Miniconda).
+Keep [the certificate](certificate_ore.txt) beside [the verifier](verify_exact_ore_en.py). Run either command from this directory using Python 3 and its standard library.
 
 ~~~sh
 OMP_NUM_THREADS=1 python3 -W error -I -B verify_exact_ore_en.py
@@ -37,7 +37,7 @@ Both modes produce the same 89 lines ending in `PASS`. The verifier checks the c
 
 | File or stream | Bytes | SHA-256 |
 |---|---:|---|
-| `verify_exact_ore_en.py` | 60,124 | `c4a8baba2f783b1271330a6fe5bc8510b7c8e563de42f4bbdc086fcc06a77cd8` |
+| `verify_exact_ore_en.py` | 60,112 | `3693c9c3401586e367bd574100e2c12358708927dfc09e904ec23899502b4980` |
 | `certificate_ore.txt` | 4,514,688 | `b8a8f69170635b9d7402dea4b36599a4ffd57e9b215af653d56b3fdf607b8931` |
 | Standard output | 4,612 | `8859a443c8d58ccc0d875952a9b6e807c60d2bfa64874a40f7b6bcb5b0febc4b` |
 
