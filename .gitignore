@@ -8,7 +8,6 @@ __pycache__/
 *.fdb_latexmk
 *.synctex.gz
 REFEREE_REPORT_LOCAL_ONLY.md
-_codex_*
 _draft_*
 _referee_*
 release/
